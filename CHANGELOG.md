@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-13)
+## Unreleased (2026-12-31)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`9e16b31`](https://github.com/stdlib-js/stdlib/commit/9e16b3172cabcfd2afc99a1d68b7e6f0c15a44fc) - **refactor:** use `constants/float64/nan` in `stats/base/dists/exponential/pdf` [(#18086)](https://github.com/stdlib-js/stdlib/pull/18086) _(by Devansh Patel)_
 -   [`42d3459`](https://github.com/stdlib-js/stdlib/commit/42d345944ad067d4b9db02cc05b6adb2f232b635) - **style:** add missing spaces [(#15143)](https://github.com/stdlib-js/stdlib/pull/15143) _(by Philipp Burckhardt)_
 -   [`cd8ce6e`](https://github.com/stdlib-js/stdlib/commit/cd8ce6eaf0b4a345e7977807c00a1348a30bf195) - **test:** migrate `stats/base/dists/exponential/pdf` to ULP-based assertions [(#15136)](https://github.com/stdlib-js/stdlib/pull/15136) _(by Aryan kumar)_
 -   [`bd60a20`](https://github.com/stdlib-js/stdlib/commit/bd60a209ca4b0989663edbbc591bc7da80294827) - **build:** update R version to 4.2.0 in lint workflows [(#11262)](https://github.com/stdlib-js/stdlib/pull/11262) _(by Mara Averick)_
@@ -28,9 +29,10 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
+-   Devansh Patel
 -   Mara Averick
 -   Philipp Burckhardt
 -   Siddhartha Mondal
